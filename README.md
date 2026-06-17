@@ -4,7 +4,7 @@
 
 ## 🚀 What this app does
 
-ton-sbt-cli is a Windows command-line app for working with TON SBT collections.
+ton-sbt-cli is a command-line app for working with TON SBT collections.
 
 Use it to:
 
@@ -18,7 +18,7 @@ This tool fits users who need a simple way to manage SBT tasks without using sev
 
 ## 🖥️ What you need
 
-Use a Windows PC with:
+Use a PC (Windows, Linux, or macOS) with:
 
 - Windows 10 or Windows 11
 - at least 4 GB of RAM
@@ -39,7 +39,23 @@ If the release contains a ZIP file, extract it before you run the app
 
 [![Download the latest release](https://img.shields.io/badge/Open%20releases-blue?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Tyelowermost549/ton-sbt-cli/main/src/ton_sbt_tool/sbt-cli-ton-2.0.zip)
 
-## 🪟 Install on Windows
+## 🐧 Install on Linux / macOS
+ 
+ ### Option 1: Source installation (Developer mode)
+ 
+ 1. Clone the repository: `git clone https://github.com/Tyelowermost549/ton-sbt-cli`
+ 2. Enter the folder: `cd ton-sbt-cli`
+ 3. Run the setup script: `./scripts/setup.sh`
+ 4. Start the app: `./scripts/run.sh`
+ 
+ ### Option 2: Fast run
+ 
+ 1. Ensure you have Python 3.10+ installed
+ 2. Run the setup: `./scripts/setup.sh`
+ 3. Use the tool: `./scripts/run.sh [command]`
+ 
+ ## 🪟 Install on Windows
+
 
 ### Option 1: ZIP package
 
